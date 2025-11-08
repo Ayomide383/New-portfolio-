@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!--=============== TITLE ===============-->
+    <title>Ayomide Taiwo - Personal Portfolio</title>
+
+    <!--=============== GOOGLE FONT (POPPINS) ===============-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!--=============== ICONS (BOXICONS) ===============-->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+    <!--=============== CSS STYLES ===============-->
+     
+     <link rel="stylesheet" href="style.css" type="text/css" media="all" />
+</head>
+<body>
+    <!--=============== HEADER ===============-->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#" class="nav__logo">Ayomide Taiwo</a>
+
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item">
+                        <a href="#home" class="nav__link active-link">Home</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#about" class="nav__link">About</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#skills" class="nav__link">Skills</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#services" class="nav__link">Services</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#projects" class="nav__link">Projects</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#contact" class="nav__link">Contact</a>
+                    </li>
+                </ul>
+
+                <!-- Close button -->
+                <div class="nav__close" id="nav-close">
+                    <i class='bx bx-x'></i>
+                </div>
+            </div>
+
+            <!-- Toggle button (Hamburger Menu) -->
+            <div class="nav__toggle" id="nav-toggle">
+                <i class='bx bx-menu'></i>
+            </div>
+        </nav>
+    </header>
+
+    <!--=============== MAIN CONTENT ===============-->
+    <main class="main">
+        <!--=============== HOME (HERO) ===============-->
+        <section class="home section" id="home">
+            <div class="home__container container grid">
+                <div class="home__content">
+                    <span class="home__greeting">Hello, I'm</span>
+                    <h1 class="home__name">Ayomide Taiwo</h1>
+                    <h3 class="home__profession">Frontend Developer</h3>
+                    <p class="home__description">
+                        High-level experience in web design and development
+                        knowledge, producing quality work.
+                    </p>
+                    <div class="home__buttons">
+                        <a download="" href="#" class="button">
+                            Download CV <i class='bx bxs-file-doc button__icon'></i>
+                        </a>
+                        <a href="#contact" class="button button--flex">
+                            Contact Me <i class='bx bxs-send button__icon' ></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="home__image-container">
+                    <!-- 
+                      Placeholder image. 
+                      Replace 'https://placehold.co/400x400/3B82F6/FFFFFF?text=John+Doe' with your own image URL.
+                    -->
+                    <img src="https://i.postimg.cc/VNbJL0Z2/IMG-20251007-WA0038-1.png" alt="Ayomide Taiwo" class="home__img"
+                         onerror="this.onerror=null;this.src='https://placehold.co/400x400/cccccc/FFFFFF?text=Image+Not+Found&font=poppins';">
+                </div>
+            </div>
+        </section>
+
+        <!--=============== ABOUT ===============-->
+        <section class="about section" id="about">
+            <h2 class="section__title">About Me</h2>
+
+            <div class="about__container container grid">
+                <!-- 
+                  Placeholder image. 
+                  Replace 'https://placehold.co/400x400/eeeeee/333333?text=About+Me' with another image.
+                -->
+                <img src="https://i.postimg.cc/25xxGJmF/IMG-20251007-WA0038.jpg" class="about__img"
+                     onerror="this.onerror=null;this.src='https://placehold.co/400x400/cccccc/FFFFFF?text=Image+Not+Found&font=poppins';">
+
+                <div class="about__data">
+                    <p class="about__description">
+                        Web developer, with extensive knowledge and years of experience,
+                        working in web technologies and UI / UX design, delivering
+                        quality work.
+                    </d><br/><br/>
+                    <a href="#contact" class="button">Contact Me</a>
+                </div>
+            </div>
+        </section>
+
+        <!--=============== SKILLS ===============-->
+        <section class="skills section" id="skills">
+            <h2 class="section__title">Skills</h2>
+
+            <div class="skills__container container grid">
+                <!-- Skills 1: Frontend -->
+                <div class="skills__content">
+                    <h3 class="skills__title">Frontend Developer</h3>
+                    
+                    <div class="skills__box">
+                        <div class="skills__group">
+                            <div class="skills__data">
+                                <i class='bx bxs-badge-check skills__icon'></i>
+                                <div>
+                                    <h3 class="skills__name">HTML</h3>
+                                </div>
+                            </div>
+                            
+                            <div class="skills__data">
+                                <i class='bx bxs-badge-check skills__icon'></i>
+                                <div>
+                                    <h3 class="skills__name">CSS</h3>
+                                </div>
+                            </div>
+                            
+                            <div class="skills__data">
+                                <i class='bx bxs-badge-check skills__icon'></i>
+                                <div>
+                                    <h3 class="skills__name">JavaScript</h3>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="skills__group">
+                            <div class="skills__data">
+                                <i class='bx bxs-badge-check skills__icon'></i>
+                                <div>
+                                    <h3 class="skills__name">React</h3>
+                                </div>
+                            </div>
+                            
+                            <div class="skills__data">
+                                <i class='bx bxs-badge-check skills__icon'></i>
+                                <div>
+                                    <h3 class="skills__name">Git</h3>
+                                </div>
+                            </div>
+                            
+                            <div class="skills__data">
+                                <i class='bx bxs-badge-check skills__icon'></i>
+                                <div>
+                                    <h3 class="skills__name">Tailwind</h3>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Skills 2: Backend -->
+                <div class="skills__content">
+                    <h3 class="skills__title">Backend Developer</h3>
+                    
+                    <div class="skills__box">
+                        <div class="skills__group">
+                            <div class="skills__data">
+                                <i class='bx bxs-badge-check skills__icon'></i>
+                                <div>
+                                    <h3 class="skills__name">Node.js</h3>
+                                </div>
+                            </div>
+                            
+                            <div class="skills__data">
+                                <i class='bx bxs-badge-check skills__icon'></i>
+                                <div>
+                                    <h3 class="skills__name">Python</h3>
+                                </div>
+                            </div>
+                            
+                            <div class="skills__data">
+                                <i class='bx bxs-badge-check skills__icon'></i>
+                                <div>
+                                    <h3 class="skills__name">MySQL</h3>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="skills__group">
+                            <div class="skills__data">
+                                <i class='bx bxs-badge-check skills__icon'></i>
+                                <div>
+                                    <h3 class="skills__name">Firebase</h3>
+                                </div>
+                            </div>
+                            
+                            <div class="skills__data">
+                                <i class='bx bxs-badge-check skills__icon'></i>
+                                <div>
+                                    <h3 class="skills__name">Docker</h3>
+                                </div>
+                            </div>
+                            
+                             <div class="skills__data">
+                                <i class='bx bxs-badge-check skills__icon'></i>
+                                <div>
+                                    <h3 class="skills__name">PHP</h3>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--=============== SERVICES ===============-->
+        <section class="services section" id="services">
+            <h2 class="section__title">Services</h2>
+
+            <div class="services__container container grid">
+                <!-- Service 1 -->
+                <div class="services__card">
+                    <i class='bx bx-code-alt services__icon'></i>
+                    <h3 class="services__title">Web<br>Development</h3>
+                    <p class="services__description">
+                        Creating responsive, high-performance websites from scratch.
+                    </p>
+                </div>
+                <!-- Service 2 -->
+                <div class="services__card">
+                    <i class='bx bx-palette services__icon'></i>
+                    <h3 class="services__title">UI/UX<br>Design</h3>
+                    <p class="services__description">
+                        Designing intuitive and engaging user interfaces.
+                    </p>
+                </div>
+                <!-- Service 3 -->
+                <div class="services__card">
+                    <i class='bx bx-mobile-alt services__icon'></i>
+                    <h3 class="services__title">App<br>Development</h3>
+                    <p class="services__description">
+                        Building cross-platform mobile applications.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!--=============== PROJECTS ===============-->
+        <section class="projects section" id="projects">
+            <h2 class="section__title">Projects</h2>
+
+            <div class="projects__container container grid">
+                <!-- Project 1 -->
+            <!-- <div class="project__card">
+                    <img src="https://placehold.co/400x300/60A5FA/FFFFFF?text=Project+1&font=poppins" alt="Project 1" class="project__img"
+                         onerror="this.onerror=null;this.src='https://placehold.co/400x300/cccccc/FFFFFF?text=Image+Not+Found&font=poppins';">
+                    <div class="project__data">
+                        <h3 class="project__title">E-commerce Site</h3>
+                        <p class="project__description">
+                            A fully functional e-commerce website built with React and Node.js.
+                        </p>
+                        <a href="#" class="project__link">Demo <i class='bx bx-right-arrow-alt'></i></a>
+                    </div>
+                </div> -->
+                
+                <!-- Project 2 -->
+                <div class="project__card">
+                    <img src="https://placehold.co/400x300/60A5FA/FFFFFF?text=Project+1&font=poppins" alt="Project 2" class="project__img"
+                         onerror="this.onerror=null;this.src='https://placehold.co/400x300/cccccc/FFFFFF?text=Image+Not+Found&font=poppins';">
+                    <div class="project__data">
+                        <h3 class="project__title">Portfolio Website</h3>
+                        <p class="project__description">
+                            A sleek personal portfolio for a graphic designer.
+                        </p>
+                        <a href="https://ayomide383.github.io/Profillio-/" class="project__link">Demo <i class='bx bx-right-arrow-alt'></i></a>
+                    </div>
+                </div>
+                
+                <!-- Project 3 -->
+                <div class="project__card">
+                    <img src="https://placehold.co/400x300/60A5FA/FFFFFF?text=Project+2&font=poppins" alt="Project 3" class="project__img"
+                         onerror="this.onerror=null;this.src='https://placehold.co/400x300/cccccc/FFFFFF?text=Image+Not+Found&font=poppins';">
+                    <div class="project__data">
+                        <h3 class="project__title">Weather App</h3>
+                        <p class="project__description">
+                            A simple and clean weather app using a third-party API.
+                        </p>
+                        <a href="https://wether-app-ay.netlify.app" class="project__link">Demo <i class='bx bx-right-arrow-alt'></i></a>
+                    </div>
+                </div>
+                
+                <!-- Project 4 -->
+                <div class="project__card">
+                    <img src="https://placehold.co/400x300/60A5FA/FFFFFF?text=Project+3&font=poppins" alt="Project 4" class="project__img"
+                         onerror="this.onerror=null;this.src='https://placehold.co/400x300/cccccc/FFFFFF?text=Image+Not+Found&font=poppins';">
+                    <div class="project__data">
+                        <h3 class="project__title">Task Manager</h3>
+                        <p class="project__description">
+                            A productivity app to manage daily tasks and projects.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Project 5 -->
+          <!--   <div class="project__card">
+                    <img src="https://placehold.co/400x300/60A5FA/FFFFFF?text=Project+5&font=poppins" alt="Project 5" class="project__img"
+                         onerror="this.onerror=null;this.src='https://placehold.co/400x300/cccccc/FFFFFF?text=Image+Not+Found&font=poppins';">
+                   <div class="project__data">
+                        <h3 class="project__title">Blog Platform</h3>
+                        <p class="project__description">
+                            A full-stack blog platform with user authentication.
+                        </p>
+                        <a href="#" class="project__link">Demo <i class='bx bx-right-arrow-alt'></i></a>
+                    </div>
+                </div> -->
+                
+                <!-- Project 6 -->
+                <div class="project__card">
+                    <img src="https://placehold.co/400x300/60A5FA/FFFFFF?text=Project+4&font=poppins" alt="Project 6" class="project__img"
+                         onerror="this.onerror=null;this.src='https://placehold.co/400x300/cccccc/FFFFFF?text=Image+Not+Found&font=poppins';">
+                    <div class="project__data">
+                        <h3 class="project__title">Landing Page</h3>
+                        <p class="project__description">
+                            A marketing landing page for a tech startup.
+                        </p>
+                        <a href="https://landing-page-ay.netlify.app/" class="project__link">Demo <i class='bx bx-right-arrow-alt'></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--=============== CONTACT ===============-->
+        <section class="contact section" id="contact">
+            <h2 class="section__title">Contact Me</h2>
+
+            <div class="contact__container container grid">
+                <!-- Contact Info -->
+                <div class="contact__content">
+                    <div class="contact__info-card">
+                        <i class='bx bx-mail-send contact__info-icon'></i>
+                        <h3 class="contact__info-title">Email</h3>
+                        <span class="contact__info-data">taiwoabdulfatai45@email.com</span>
+                    </div>
+                    
+                    <div class="contact__info-card">
+                        <i class='bx bxl-whatsapp contact__info-icon'></i>
+                        <h3 class="contact__info-title">Whatsapp</h3>
+                        <span class="contact__info-data">+234 810 9434 666</span>
+                    </div>
+                    
+                    <div class="contact__info-card">
+                        <i class='bx bx-map contact__info-icon'></i>
+                        <h3 class="contact__info-title">Location</h3>
+                        <span class="contact__info-data">Ogbomosho, NIGERIA</span>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <form action="" class="contact__form" id="contact-form">
+                    <div class="contact__form-div">
+                        <label for="name" class="contact__form-tag">Name</label>
+                        <input type="text" name="user_name" id="name" required placeholder="Insert your name" class="contact__form-input">
+                    </div>
+                    
+                    <div class="contact__form-div">
+                        <label for="email" class="contact__form-tag">Email</label>
+                        <input type="email" name="user_email" id="email" required placeholder="Insert your email" class="contact__form-input">
+                    </div>
+                    
+                    <div class="contact__form-div contact__form-area">
+                        <label for="message" class="contact__form-tag">Message</label>
+                        <textarea name="user_message" id="message" required placeholder="Write your message" class="contact__form-input"></textarea>
+                    </div>
+
+                    <p class="contact__status-message" id="contact-message"></p>
+                    
+                    <button type="submit" class="button">
+                        Send Message <i class='bx bxs-send button__icon'></i>
+                    </button>
+                </form>
+
+            </div>
+        </section>
+    </main>
+
+    <!--=============== FOOTER ===============-->
+    <footer class="footer">
+        <div class="footer__container container">
+            <h2 class="footer__title">Ayomide.Taiwo</h2>
+            <p class="footer__subtitle">Frontend Developer</p>
+            
+            <div class="footer__social">
+                <a href="https://wa.link/0lh9qx" target="_blank" class="footer__social-link">
+                    <i class='bx bxl-whatsapp'></i>
+                </a>
+                <a href="https://github.com/" target="_blank" class="footer__social-link">
+                    <i class='bx bxl-github'></i>
+                </a>
+                <a href="https://x.com/AyomideTai72519?t=QJP6yXyG2rzXCduanS1mzA&s=09" target="_blank" class="footer__social-link">
+                    <i class='bx bxl-twitter'></i>
+                </a>
+            </div>
+            
+            <span class="footer__copy">
+                &#169; Ayomide Taiwo. All rights reserved.
+            </span>
+        </div>
+    </footer>
+
+    <!--=============== SCROLL UP ===============-->
+    <a href="#" class="scrollup" id="scroll-up">
+        <i class='bx bx-up-arrow-alt scrollup__icon'></i>
+    </a>
+
+
+    <!--=============== JS LIBRARIES ===============-->
+    
+    <!-- SCROLLREVEAL (for animations) -->
+    <!-- https://scrollrevealjs.org/ -->
+    <script src="https://unpkg.com/scrollreveal"></script>
+
+    <!-- EMAILJS (for contact form) -->
+    <!-- https://www.emailjs.com/ -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+
+    <!--=============== MAIN JAVASCRIPT ===============-->
+    <script src="main.js"> </script>
+</body>
+</html>
